@@ -11,6 +11,48 @@
 	)
 	(lib_symbols)
 	(sheet
+		(at 157.48 107.95)
+		(size 53.34 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0ce7f5e4-f869-490f-9f97-69e25820296e")
+		(property "Sheetname" "MotorDriver"
+			(at 157.48 107.2384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MotorDriver.kicad_sch"
+			(at 157.48 140.2846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ROM_Battery_Controller_V1"
+				(path "/bbdc4c5d-71bf-4e97-9911-32788d59505d"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 31.75 67.31)
 		(size 53.34 31.75)
 		(exclude_from_sim no)
@@ -48,48 +90,6 @@
 			(project "ROM_Battery_Controller_V1"
 				(path "/bbdc4c5d-71bf-4e97-9911-32788d59505d"
 					(page "7")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 95.25 107.95)
-		(size 53.34 31.75)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "41fea0ce-1e48-4636-9608-ccc05364680d")
-		(property "Sheetname" "UART1"
-			(at 95.25 107.2384 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "UART1.kicad_sch"
-			(at 95.25 140.2846 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "ROM_Battery_Controller_V1"
-				(path "/bbdc4c5d-71bf-4e97-9911-32788d59505d"
-					(page "9")
 				)
 			)
 		)
@@ -194,7 +194,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "aa46664f-b47b-4ed1-a1a3-814b9f7bf465")
-		(property "Sheetname" "UART0"
+		(property "Sheetname" "UART1"
 			(at 31.75 107.2384 0)
 			(effects
 				(font
@@ -203,7 +203,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "UART0.kicad_sch"
+		(property "Sheetfile" "UART1.kicad_sch"
 			(at 31.75 140.2846 0)
 			(effects
 				(font
