@@ -1054,6 +1054,18 @@
 		(uuid "549c5122-0560-4572-be17-93ccb7b37572")
 	)
 	(junction
+		(at 114.3 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7420815b-ed56-4186-a69e-afb5c3f92305")
+	)
+	(junction
+		(at 102.87 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a9bde502-4cfd-4e6e-bb2c-e8cb2cb2449a")
+	)
+	(junction
 		(at 157.48 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1076,6 +1088,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dded1121-e877-466f-8b97-f2fd69fc4f93")
+	)
+	(wire
+		(pts
+			(xy 114.3 132.08) (xy 127 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01792f8b-19d3-4266-a5ae-8f88b8ab865c")
 	)
 	(wire
 		(pts
@@ -1119,6 +1141,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 142.24) (xy 114.3 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30243b2c-9bb3-4aaf-96e4-800570b095a2")
+	)
+	(wire
+		(pts
 			(xy 142.24 134.62) (xy 146.05 134.62)
 		)
 		(stroke
@@ -1149,7 +1181,17 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 132.08) (xy 127 132.08)
+			(xy 114.3 132.08) (xy 114.3 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43a1b79c-d819-40bb-89ef-6eacbdc8d16c")
+	)
+	(wire
+		(pts
+			(xy 102.87 132.08) (xy 114.3 132.08)
 		)
 		(stroke
 			(width 0)
@@ -1219,7 +1261,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 142.24) (xy 102.87 146.05)
+			(xy 102.87 142.24) (xy 102.87 144.78)
 		)
 		(stroke
 			(width 0)
@@ -1236,6 +1278,16 @@
 			(type default)
 		)
 		(uuid "81edc4f5-ac2c-4eea-86be-b5b4832d1ef5")
+	)
+	(wire
+		(pts
+			(xy 102.87 144.78) (xy 102.87 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8597bade-3e84-4309-9a1d-d6ca8051cb1a")
 	)
 	(wire
 		(pts
@@ -1359,6 +1411,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 144.78) (xy 102.87 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc412832-24bf-46bc-81a3-dac9b80e27d3")
+	)
+	(wire
+		(pts
 			(xy 121.92 147.32) (xy 142.24 147.32)
 		)
 		(stroke
@@ -1385,6 +1447,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+29V"
+		(shape input)
+		(at 102.87 120.65 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6f0b6b02-ab25-4f7f-966e-83092083989a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 94.8048 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -1482,7 +1566,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 149.86 136.398 90)
 			(effects
 				(font
@@ -1861,7 +1945,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 101.092 125.73 90)
 			(effects
 				(font
@@ -2064,7 +2148,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 101.092 138.43 90)
 			(effects
 				(font
@@ -2101,6 +2185,73 @@
 			(project "ROM_Battery_Controller_V1"
 				(path "/bbdc4c5d-71bf-4e97-9911-32788d59505d/7932a380-4064-443f-b4ea-13ecceefc644"
 					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 114.3 138.43 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c076166c-adf0-4be1-9efa-8f72b227269a")
+		(property "Reference" "C44"
+			(at 116.586 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nf"
+			(at 110.998 138.684 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 113.3348 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 114.3 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 114.3 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ba4e1df0-e17c-4c9c-89ea-372e31421415")
+		)
+		(pin "1"
+			(uuid "e057dd7d-e494-46da-a04a-b6d137cbbfcc")
+		)
+		(instances
+			(project "ROM_Battery_Controller_V1"
+				(path "/bbdc4c5d-71bf-4e97-9911-32788d59505d/7932a380-4064-443f-b4ea-13ecceefc644"
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -2200,7 +2351,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 155.702 139.7 90)
 			(effects
 				(font

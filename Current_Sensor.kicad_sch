@@ -1917,6 +1917,28 @@
 		)
 		(uuid "ff9bc561-7e8d-4550-986a-e8ffdef9edcc")
 	)
+	(global_label "+29V"
+		(shape input)
+		(at 77.47 31.75 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "50781beb-a94f-47e1-b27d-4975f87f448a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 69.4048 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "CurrentINPUT"
 		(shape input)
 		(at 185.42 82.55 0)
@@ -2098,7 +2120,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 157.48 84.328 90)
 			(effects
 				(font
@@ -2595,7 +2617,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 163.322 87.63 90)
 			(effects
 				(font
